@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Klimatzonerna – klimat och vegetationszoner, geografi åk 4–6</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Klimatzonerna i geografi åk 4–6: se ett landskap, en växt eller ett djur – eller hör hur klimatet är – och välj rätt klimatzon. Frågan läses upp.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Klimatzonerna</h1>
+    <p class="starttext">Jorden har många olika klimat. En klimatzon är ett område där vädret och växterna liknar varandra – från polartrakternas is till regnskogens värme. Du får se ett landskap, en växt eller ett djur, eller höra hur klimatet är, och så väljer du vilken klimatzon det är. Rätt svar ger en stjärna, och fel kostar inget: försök igen, och efter två försök visar appen rätt svar.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 4–6, geografi. En runda tar ungefär fem minuter.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, geografi åk 4–6:</strong> ”Klimat- och vegetationszoner samt på vilka sätt klimatet påverkar människans livsmiljöer.” (GE.4-6.1.3)</p>
+      <p>Appen tränar de åtta vanligaste klimat- och vegetationszonerna: polartrakterna, tundran, taigan (barrskogen), tempererad lövskog, medelhavsklimatet, savannen, öknen och tropisk regnskog. Nivå 1 visar ett landskap och eleven känner igen zonen. Nivå 2 visar en växt eller ett djur och eleven kopplar den till sin zon. Nivå 3 beskriver klimatet med ord och eleven kopplar beskrivningen till rätt zon. Frågan skrivs och läses upp, så appen fungerar med ljudet avstängt.</p>
+      <p>Fakta: en klimatzon har ett bestämt klimat (värme, nederbörd och årstider) och därmed bestämda växter och djur. Beskrivningarna av zonen nämner aldrig zonens namn, så eleven måste känna igen klimatet och inte gissa på ordet. Källor: SMHI (klimat), Nationalencyklopedin (vegetationszoner) och läroböcker i geografi åk 4–6. Kunskapskrav: Skolverket, Lgr22. Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn.</p>
+    </div>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">Nivå 1</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <p id="fragText" aria-live="polite"></p>
+  <div id="scen" aria-label="Ett landskap, en växt eller ett djur, eller ett väderkort"></div>
+  <p id="svarText" aria-live="polite"></p>
+
+  <div id="bricka" aria-label="Svarskort med klimatzoner"></div>
+
+  <div id="nastarad">
+    <button id="nasta" type="button" hidden>Nästa</button>
+  </div>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <div id="rutaSiffra"></div>
+    <button id="rutaKnapp" type="button" aria-label="Nästa nivå">↻</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>

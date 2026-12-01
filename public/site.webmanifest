@@ -1,0 +1,15 @@
+{
+  "name": "Klimatzonerna",
+  "short_name": "Klimatzonerna",
+  "description": "Klimat- och vegetationszoner – se ett landskap, en växt eller ett djur och välj rätt klimatzon. Geografi åk 4–6.",
+  "lang": "sv",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF7EF",
+  "theme_color": "#FBF7EF",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
