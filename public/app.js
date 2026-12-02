@@ -102,21 +102,32 @@ function landskapSvg(zon) {
 function varelseSvg(zon) {
   let art = '';
   if (zon === 'polar') {
-    art = `<ellipse cx="100" cy="100" rx="52" ry="34" fill="#F2F5F8" stroke="#B9C6D2" stroke-width="2"/>
-      <circle cx="62" cy="74" r="22" fill="#F2F5F8" stroke="#B9C6D2" stroke-width="2"/>
-      <circle cx="52" cy="60" r="7" fill="#F2F5F8" stroke="#B9C6D2" stroke-width="2"/>
-      <circle cx="70" cy="72" r="3.5" fill="#2C2A26"/><circle cx="56" cy="86" r="5" fill="#2C2A26"/>
-      <rect x="66" y="126" width="14" height="20" rx="6" fill="#E4EAF0"/>
-      <rect x="120" y="126" width="14" height="20" rx="6" fill="#E4EAF0"/>
-      <rect x="86" y="128" width="13" height="18" rx="6" fill="#E4EAF0"/>`;
+    art = `<rect x="70" y="112" width="16" height="36" rx="6" fill="#E4EAF0" stroke="#B9C6D2" stroke-width="2"/>
+      <rect x="140" y="112" width="16" height="36" rx="6" fill="#E4EAF0" stroke="#B9C6D2" stroke-width="2"/>
+      <ellipse cx="114" cy="96" rx="56" ry="32" fill="#F2F5F8" stroke="#B9C6D2" stroke-width="2"/>
+      <rect x="88" y="114" width="16" height="36" rx="6" fill="#F2F5F8" stroke="#B9C6D2" stroke-width="2"/>
+      <rect x="122" y="114" width="16" height="36" rx="6" fill="#F2F5F8" stroke="#B9C6D2" stroke-width="2"/>
+      <path d="M74 84 q-14 2 -22 12 l14 16 q12 -4 20 -14z" fill="#F2F5F8"/>
+      <ellipse cx="48" cy="104" rx="26" ry="15" fill="#F2F5F8" stroke="#B9C6D2" stroke-width="2"/>
+      <circle cx="58" cy="90" r="6" fill="#F2F5F8" stroke="#B9C6D2" stroke-width="2"/>
+      <circle cx="46" cy="99" r="3.5" fill="#2C2A26"/><ellipse cx="24" cy="104" rx="5" ry="4" fill="#2C2A26"/>`;
   } else if (zon === 'tundra') {
-    art = `<ellipse cx="104" cy="100" rx="46" ry="30" fill="#8A5A33"/>
-      <ellipse cx="66" cy="80" rx="22" ry="18" fill="#8A5A33"/>
-      <path d="M58 62 q-4 -22 -14 -30 M58 62 q6 -20 16 -28 M58 62 q-16 -12 -26 -10" stroke="#6B4A2B" stroke-width="4" fill="none" stroke-linecap="round"/>
-      <circle cx="70" cy="78" r="3.5" fill="#2C2A26"/>
-      <rect x="78" y="122" width="11" height="26" rx="5" fill="#6B4A2B"/>
-      <rect x="104" y="122" width="11" height="26" rx="5" fill="#6B4A2B"/>
-      <rect x="128" y="120" width="11" height="26" rx="5" fill="#6B4A2B"/>`;
+    art = `<g stroke="#6B4A2B" stroke-width="4" fill="none" stroke-linecap="round">
+        <path d="M62 52 q-6 -20 -22 -34 M50 32 q-12 -2 -18 4 M44 24 q2 -10 -2 -18"/>
+        <path d="M70 52 q8 -22 26 -32 M86 26 q2 -12 -4 -18 M92 22 q12 -2 16 6"/></g>
+      <rect x="82" y="112" width="9" height="40" rx="4" fill="#7A4E2C"/>
+      <rect x="132" y="112" width="9" height="40" rx="4" fill="#7A4E2C"/>
+      <ellipse cx="114" cy="98" rx="46" ry="26" fill="#8A5A33"/>
+      <rect x="96" y="114" width="9" height="40" rx="4" fill="#8A5A33"/>
+      <rect x="144" y="112" width="9" height="40" rx="4" fill="#8A5A33"/>
+      <g fill="#3A2A1C"><rect x="82" y="148" width="9" height="5" rx="2"/><rect x="96" y="150" width="9" height="5" rx="2"/><rect x="132" y="148" width="9" height="5" rx="2"/><rect x="144" y="148" width="9" height="5" rx="2"/></g>
+      <path d="M82 84 L62 62 L76 56 L94 80z" fill="#8A5A33"/>
+      <path d="M86 92 q-10 6 -14 -6 l-6 -16 q12 6 20 22z" fill="#EDE3D2"/>
+      <ellipse cx="58" cy="64" rx="22" ry="12" fill="#8A5A33" transform="rotate(20 58 64)"/>
+      <ellipse cx="40" cy="58" rx="9" ry="7" fill="#6B4A2B" transform="rotate(20 40 58)"/>
+      <ellipse cx="72" cy="54" rx="8" ry="4" fill="#6B4A2B" transform="rotate(-30 72 54)"/>
+      <circle cx="60" cy="58" r="3.5" fill="#2C2A26"/>
+      <ellipse cx="160" cy="88" rx="6" ry="4" fill="#EDE3D2"/>`;
   } else if (zon === 'taiga') {
     art = `<rect x="96" y="128" width="12" height="34" fill="#6B4A2B"/>
       <polygon points="70,132 134,132 102,92" fill="#2F5D3A"/>
