@@ -348,6 +348,7 @@ function init() {
     if (document.hidden || S.klar || S.lage !== 'spel') return;
     if (S.puls.length) return;
     if (performance.now() - S.last < 9000) return;
+    if (!S.upp[S.i]) return; /* still on the start screen */
     S.puls = [DL.svarFor(S.upp[S.i])];
     ritaSvar();
     window.skolappar?.event('hint');
